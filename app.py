@@ -5,7 +5,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
-st.title("project QA Assistant")
+st.title("WELCOME TO AMEYA'S PROJECT:-")
 AUTH_KEY=st.secrets["myauth"]
 @st.cache_resource
 def load_data():
@@ -21,7 +21,7 @@ def load_data():
 
 db = load_data()
 
-query = st.text_input("ask you question")
+query = st.text_input("ask you question FROM unit 4 i.e-rnn,vae,gan,diffusion models,transformers,llm, xai,alignment,quick refrence")
 
 if query:
     results = db.similarity_search(query)
