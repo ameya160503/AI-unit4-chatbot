@@ -1,8 +1,0 @@
-streamlit
-langchain-text-splitters
-chromadb
-langchain-google-genai
-langchain-community
-pyngrok
-google.colab
-pypdf
