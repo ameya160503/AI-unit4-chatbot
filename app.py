@@ -14,7 +14,7 @@ def load_data():
     
     text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
     docs = text_splitter.split_documents(docs)
-    os.environ["GOOGLE_API_KEY"]=st.seecrets["myapi"]
+    os.environ["GOOGLE_API_KEY"]=st.secrets["myapi"]
     embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
     db = Chroma.from_documents(docs, embeddings)
     return db
