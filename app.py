@@ -6,15 +6,15 @@ from langchain_community.vectorstores import Chroma
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
 st.title("project QA Assistant")
-
+AUTH_KEY=st.secrets["ATH_KEY"]
 @st.cache_resource
 def load_data():
     loader = PyPDFLoader('ai unit 4 prop proj.pdf')
     docs = loader.load()
-
+    
     text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
     docs = text_splitter.split_documents(docs)
-
+    os.environ["GOOGLE_API_KEY"]=st.seecrets[["GOOGLE_API_KEY"]
     embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
     db = Chroma.from_documents(docs, embeddings)
     return db
