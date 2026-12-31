@@ -9,7 +9,7 @@ st.title("project QA Assistant")
 
 @st.cache_resource
 def load_data():
-    loader = PyPDFLoader('/content/ai unit 4 prop proj.pdf')
+    loader = PyPDFLoader('ai unit 4 prop proj.pdf')
     docs = loader.load()
 
     text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
