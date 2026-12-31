@@ -6,7 +6,7 @@ from langchain_community.vectorstores import Chroma
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
 st.title("project QA Assistant")
-AUTH_KEY=st.secrets["ATH_KEY"]
+AUTH_KEY=st.secrets["AUTH_KEY"]
 @st.cache_resource
 def load_data():
     loader = PyPDFLoader('ai unit 4 prop proj.pdf')
